@@ -18,3 +18,6 @@ Data : Merchant ID , Consumer ID , Sale Amount , Date
 * Ruby 2 or greater
 * Database : anything but should contain at least a few transactions merchants and consumers .
 * Framework : Rails , Sinatra , or Grape
+
+### Restful API Solution -
+            [reference document](https://github.com/rah00l/transactions-api/blob/master/ROR_1st_assignment_api_related.pdf)
